@@ -1,0 +1,59 @@
+# SPDX-FileCopyrightText: 2026 chexo3, chexo4, Byte, 2.pow.8 [All handles refer to the same natural person.]
+#
+# SPDX-License-Identifier: MIT AND AGPL-3.0-or-later
+
+# Made with love without AI. Mit Liebe und ohne KI gemacht.
+
+# Light Harness
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingOuterServiceAnimalHarnessLight
+  name: Service Animal Harness
+  description: A service animal harness designed for animals that walk upright. Comes with multiple handholds for easier handling. This one is smaller and covers just the upper torso.
+  suffix: Light
+  components:
+  - type: Sprite
+    sprite: _Everdream/Clothing/OuterClothing/Vests/ServiceAnimalHarness/service_animal_harness_light.rsi
+    scale: 0.8, 0.8
+    layers:
+    - state: icon
+    - state: icon_color
+      shader: unshaded
+      color: "#2551b7"
+  - type: Clothing
+    sprite: _Everdream/Clothing/OuterClothing/Vests/ServiceAnimalHarness/service_animal_harness_light.rsi
+    clothingVisuals:
+      outerClothing:
+      - state: equipped-OUTERCLOTHING
+      - state: equipped-OUTERCLOTHING_color
+        shader: unshaded
+        color: "#2551b7"
+  - type: LeashAnchor
+    offset: 0, 0.15
+
+# Heavy Harness
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingOuterServiceAnimalHarnessHeavy
+  name: Service Animal Harness
+  description: A service animal harness designed for animals that walk upright. Comes with multiple handholds for easier handling. This one is larger and covers the entire torso.
+  suffix: Heavy
+  components:
+  - type: Sprite
+    sprite: _Everdream/Clothing/OuterClothing/Vests/ServiceAnimalHarness/service_animal_harness_heavy.rsi
+    scale: 0.8, 0.8
+    layers:
+    - state: icon
+    - state: icon_color
+      shader: unshaded
+      color: "#2551b7"
+  - type: Clothing
+    sprite: _Everdream/Clothing/OuterClothing/Vests/ServiceAnimalHarness/service_animal_harness_heavy.rsi
+    clothingVisuals:
+      outerClothing:
+      - state: equipped-OUTERCLOTHING
+      - state: equipped-OUTERCLOTHING_color
+        shader: unshaded
+        color: "#2551b7"
+  - type: LeashAnchor
+    offset: 0, 0.15

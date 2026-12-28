@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "license": "CC-BY-4.0",
+  "copyright": "Made by GWDYMT",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+  {
+    "name": "icon"
+  },
+  {
+    "name": "icon_color"
+  },
+  {
+    "name": "equipped-OUTERCLOTHING",
+    "directions": 4
+  },
+  {
+    "name": "equipped-OUTERCLOTHING_color",
+    "directions": 4
+  }
+  ]
+}
